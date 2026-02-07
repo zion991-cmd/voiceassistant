@@ -1,0 +1,35 @@
+# GPU 加速版本 (CUDA 12.1)
+torch==2.5.1+cu121
+torchaudio==2.5.1+cu121
+
+# CUDA 版本的 faster-whisper
+faster-whisper==1.1.1
+
+# LLM 客户端
+ollama==0.4.0
+
+# TTS 引擎
+edge-tts==7.2.7
+
+# Porcupine 唤醒词引擎
+pvporcupine==3.0.2
+
+# 音频处理
+pyaudio==0.2.14
+numpy==1.26.4
+soundfile==0.12.1
+pydub==0.25.1
+librosa==0.10.2
+
+# 说话人识别 (pyannote-audio)
+pyannote.audio==4.0.3
+
+# 系统工具
+pywin32==307
+keyboard==0.13.5
+colorama==0.4.6
+pygame==2.6.1
+
+# 测试工具
+pytest==9.0.2
+pytest-mock==3.15.1
